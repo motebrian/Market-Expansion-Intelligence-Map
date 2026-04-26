@@ -1,0 +1,7 @@
+folium==0.17.0
+streamlit-folium==0.22.0
+numpy
+pandas
+plotly
+streamlit
+scikit-learn
